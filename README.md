@@ -1,4 +1,5 @@
 # Minimax H3 Workspace (Uncensored Edition)
+# Данный форк заморожен и остается как есть. Вместо него делается другое приложение, главным принципом которого будет максимальная простота для тех, кто не желает разбираться с ComfyUI
 
 [![Platform Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(64--bit)-0078d4.svg?logo=windows)](https://github.com/mrtek/minimax-h3-workspace-uncensored/releases)
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776ab.svg?logo=python)](https://www.python.org/)
